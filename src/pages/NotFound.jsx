@@ -7,7 +7,7 @@ export default function NotFound() {
         
         {/* Judul Utama */}
         <h1 className="mt-4 text-3xl font-bold tracking-tight text-gray-900 sm:text-5xl">
-          Halaman Tidak Ditemukan
+          Halaman Tidak Ditemukan karena baha lagi marah
         </h1>
         
         {/* Deskripsi */}
