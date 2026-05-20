@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Nasi Goreng Spesial",
+    "price": 35000,
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=400&q=80",
+    "category": "Nasi",
+    "badge": "Terlaris"
+  },
+  {
+    "id": 2,
+    "name": "Ayam Bakar Madu",
+    "price": 45000,
+    "image": "https://images.unsplash.com/photo-1598103442097-8b74394b95c7?w=400&q=80",
+    "category": "Ayam",
+    "badge": "Baru"
+  },
+  {
+    "id": 3,
+    "name": "Soto Betawi",
+    "price": 30000,
+    "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400&q=80",
+    "category": "Sop",
+    "badge": null
+  },
+  {
+    "id": 4,
+    "name": "Rendang Daging",
+    "price": 55000,
+    "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400&q=80",
+    "category": "Daging",
+    "badge": "Favorit"
+  },
+  {
+    "id": 5,
+    "name": "Mie Goreng Seafood",
+    "price": 40000,
+    "image": "https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=400&q=80",
+    "category": "Mie",
+    "badge": null
+  },
+  {
+    "id": 6,
+    "name": "Gado-Gado Jakarta",
+    "price": 28000,
+    "image": "https://images.unsplash.com/photo-1546069901-5ec6a79120b0?w=400&q=80",
+    "category": "Sayur",
+    "badge": "Sehat"
+  }
+]

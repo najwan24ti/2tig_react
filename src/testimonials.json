@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Rina Kartika",
+    "review": "Sedap benar-benar mengubah cara saya memesan makanan. Prosesnya cepat, pilihan banyak, dan makanannya selalu tiba panas!",
+    "rating": 5,
+    "avatar": "https://avatar-placeholder.iran.liara.run/public/boy?username=Rina"
+  },
+  {
+    "id": 2,
+    "name": "Budi Santoso",
+    "review": "Saya sudah coba banyak aplikasi pesan antar makanan, tapi Sedap yang paling memuaskan. Harga terjangkau dan kualitas terjaga.",
+    "rating": 5,
+    "avatar": "https://avatar-placeholder.iran.liara.run/public/boy?username=Budi"
+  },
+  {
+    "id": 3,
+    "name": "Siti Nurhaliza",
+    "review": "Menu lengkap banget, dari masakan rumahan sampai makanan kekinian semuanya ada. Cocok buat keluarga!",
+    "rating": 4,
+    "avatar": "https://avatar-placeholder.iran.liara.run/public/girl?username=Siti"
+  },
+  {
+    "id": 4,
+    "name": "Dian Permata",
+    "review": "Pengalaman pesan makanan yang menyenangkan. UI-nya bersih dan mudah digunakan. Kurir juga ramah dan tepat waktu.",
+    "rating": 5,
+    "avatar": "https://avatar-placeholder.iran.liara.run/public/girl?username=Dian"
+  },
+  {
+    "id": 5,
+    "name": "Agus Wirawan",
+    "review": "Fitur tracking pesanan real-time sangat membantu. Tidak perlu khawatir lagi menunggu tanpa tahu posisi makanan.",
+    "rating": 5,
+    "avatar": "https://avatar-placeholder.iran.liara.run/public/boy?username=Agus"
+  }
+]
